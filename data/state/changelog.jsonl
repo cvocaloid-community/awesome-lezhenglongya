@@ -10,3 +10,15 @@
 {"at":"2026-12-17T16:41:58Z","action":"radar-scan","scanned":38,"queued":1,"excluded":0,"skipped":37,"watermark":"2026-12-17"}
 {"at":"2026-12-17T16:42:00Z","action":"issue-open","repo":"cvocaloid-community/awesome-luotianyi","number":2}
 {"at":"2026-12-17T21:19:41Z","action":"radar-scan","scanned":39,"queued":0,"excluded":0,"skipped":38,"watermark":"2026-12-17"}
+{"at":"2026-12-17T21:54:08Z","action":"exclude","repo":"IGuanggg/Some-Stars-Main","id":841783372,"reason":"aggregator: README indexes many unrelated repositories","actor":"automation"}
+{"at":"2026-12-17T21:54:08Z","action":"exclude","repo":"imsai-sh/awesome-deepseek-harness-plugins","id":1333844474,"reason":"aggregator: README indexes many unrelated repositories","actor":"automation"}
+{"at":"2026-12-17T21:54:12Z","action":"exclude","repo":"lovstudio/skills","id":1199254942,"reason":"aggregator: README indexes many unrelated repositories","actor":"automation"}
+{"at":"2026-12-17T21:54:14Z","action":"exclude","repo":"wangjiezhe/awesome-stars","id":64724851,"reason":"aggregator: README indexes many unrelated repositories","actor":"automation"}
+{"at":"2026-12-17T21:54:15Z","action":"exclude","repo":"Mr-xn/Penetration_Testing_POC","id":198552685,"reason":"aggregator: README indexes many unrelated repositories","actor":"automation"}
+{"at":"2026-12-17T21:54:16Z","action":"exclude","repo":"ygx2378/awesome-fable-5-2-games","id":1455489419,"reason":"aggregator: README indexes many unrelated repositories","actor":"automation"}
+{"at":"2026-12-17T21:54:16Z","action":"exclude","repo":"cvocaloid-community/awesome-cvocaloid","id":1499973160,"reason":"aggregator: README indexes many unrelated repositories","actor":"automation"}
+{"at":"2026-12-17T21:54:18Z","action":"exclude","repo":"losebird/dsh-plugin-market","id":1335183530,"reason":"aggregator: README indexes many unrelated repositories","actor":"automation"}
+{"at":"2026-12-17T21:54:21Z","action":"exclude","repo":"jaxxchen003/awesome-codex-skills","id":1449622200,"reason":"aggregator: README indexes many unrelated repositories","actor":"automation"}
+{"at":"2026-12-17T21:54:22Z","action":"exclude","repo":"dick318/awesome-stars","id":489605306,"reason":"aggregator: README indexes many unrelated repositories","actor":"automation"}
+{"at":"2026-12-17T21:54:23Z","action":"exclude","repo":"zhaojunliing/awesome-stars","id":845309159,"reason":"aggregator: README indexes many unrelated repositories","actor":"automation"}
+{"at":"2026-12-17T21:54:24Z","action":"catalog-scan","scanned":178,"queued":2,"excluded":11,"updated":0,"water":"2026-12-17"}
