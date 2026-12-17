@@ -1,4 +1,47 @@
 {
   "version": 1,
-  "entries": []
+  "entries": [
+    {
+      "id": 104337773,
+      "full_name": "1c7/chinese-independent-developer",
+      "reason": "aggregator: README indexes many unrelated repositories",
+      "at": "2026-12-17"
+    },
+    {
+      "id": 391535360,
+      "full_name": "IceTiki/ruoli-sign-optimization",
+      "reason": "archived",
+      "at": "2026-12-17"
+    },
+    {
+      "id": 1215126598,
+      "full_name": "JuneYaooo/awesome-ai-media-cn",
+      "reason": "aggregator: README indexes many unrelated repositories",
+      "at": "2026-12-17"
+    },
+    {
+      "id": 808060572,
+      "full_name": "llf007/public-apis-cn",
+      "reason": "aggregator: README indexes many unrelated repositories",
+      "at": "2026-12-17"
+    },
+    {
+      "id": 607104028,
+      "full_name": "NAOSI-DLUT/Campus2024",
+      "reason": "archived",
+      "at": "2026-12-17"
+    },
+    {
+      "id": 643696288,
+      "full_name": "wgwang/awesome-LLMs-In-China",
+      "reason": "aggregator: README indexes many unrelated repositories",
+      "at": "2026-12-17"
+    },
+    {
+      "id": 12710252,
+      "full_name": "XadillaX/xto",
+      "reason": "archived",
+      "at": "2026-12-17"
+    }
+  ]
 }
