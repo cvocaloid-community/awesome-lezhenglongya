@@ -28,3 +28,4 @@
 {"at":"2026-12-18T04:37:35Z","action":"exclude","repo":"maqibg/Stargazer","id":933188396,"reason":"aggregator: README indexes many unrelated repositories","actor":"automation"}
 {"at":"2026-12-18T04:37:36Z","action":"exclude","repo":"soycodetrail/vibe-coding-gallery","id":1333636070,"reason":"aggregator: README indexes many unrelated repositories","actor":"automation"}
 {"at":"2026-12-18T04:37:36Z","action":"catalog-scan","scanned":187,"queued":0,"excluded":2,"updated":0,"water":"2026-12-18"}
+{"at":"2026-12-18T08:27:27Z","action":"radar-scan","scanned":15,"queued":0,"excluded":0,"skipped":15,"watermark":"2026-12-18"}
