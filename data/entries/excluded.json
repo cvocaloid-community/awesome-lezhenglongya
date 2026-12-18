@@ -68,6 +68,12 @@
       "at": "2026-12-17"
     },
     {
+      "id": 933188396,
+      "full_name": "maqibg/Stargazer",
+      "reason": "aggregator: README indexes many unrelated repositories",
+      "at": "2026-12-18"
+    },
+    {
       "id": 198552685,
       "full_name": "Mr-xn/Penetration_Testing_POC",
       "reason": "aggregator: README indexes many unrelated repositories",
@@ -78,6 +84,12 @@
       "full_name": "NAOSI-DLUT/Campus2024",
       "reason": "archived",
       "at": "2026-12-17"
+    },
+    {
+      "id": 1333636070,
+      "full_name": "soycodetrail/vibe-coding-gallery",
+      "reason": "aggregator: README indexes many unrelated repositories",
+      "at": "2026-12-18"
     },
     {
       "id": 64724851,
