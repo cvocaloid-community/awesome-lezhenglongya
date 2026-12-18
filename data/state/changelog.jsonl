@@ -36,3 +36,5 @@
 {"at":"2026-12-18T12:15:15Z","action":"catalog-scan","scanned":119,"queued":0,"excluded":4,"updated":0,"water":"2026-12-18"}
 {"at":"2026-12-18T15:50:41Z","action":"radar-scan","scanned":17,"queued":0,"excluded":0,"skipped":17,"watermark":"2026-12-18"}
 {"at":"2026-12-18T20:36:51Z","action":"radar-scan","scanned":18,"queued":0,"excluded":0,"skipped":18,"watermark":"2026-12-18"}
+{"at":"2026-12-18T21:43:22Z","action":"exclude","repo":"killvxk/gitweekly","id":1024405218,"reason":"aggregator: README indexes many unrelated repositories","actor":"automation"}
+{"at":"2026-12-18T21:43:25Z","action":"catalog-scan","scanned":180,"queued":0,"excluded":1,"updated":0,"water":"2026-12-18"}
