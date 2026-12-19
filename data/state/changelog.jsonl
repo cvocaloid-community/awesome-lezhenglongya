@@ -40,3 +40,16 @@
 {"at":"2026-12-18T21:43:25Z","action":"catalog-scan","scanned":180,"queued":0,"excluded":1,"updated":0,"water":"2026-12-18"}
 {"at":"2026-12-19T00:40:08Z","action":"radar-scan","scanned":19,"queued":0,"excluded":0,"skipped":18,"watermark":"2026-12-19"}
 {"at":"2026-12-19T04:29:56Z","action":"catalog-scan","scanned":190,"queued":0,"excluded":0,"updated":0,"water":"2026-12-19"}
+{"at":"2026-12-19T06:27:27Z","action":"exclude","repo":"8801chat/qnchu","id":1502889247,"reason":"empty","actor":"automation"}
+{"at":"2026-12-19T06:27:28Z","action":"exclude","repo":"healtright/wajtu","id":1502889250,"reason":"empty","actor":"automation"}
+{"at":"2026-12-19T06:27:28Z","action":"exclude","repo":"xzhangm/qvlm","id":1502889248,"reason":"empty","actor":"automation"}
+{"at":"2026-12-19T06:27:28Z","action":"exclude","repo":"darkmap4/nmco","id":1502889249,"reason":"empty","actor":"automation"}
+{"at":"2026-12-19T06:27:29Z","action":"exclude","repo":"vectorcrisp9/llmi","id":1502913359,"reason":"empty","actor":"automation"}
+{"at":"2026-12-19T06:27:29Z","action":"exclude","repo":"brave-xenon79/wmvir","id":1502913360,"reason":"empty","actor":"automation"}
+{"at":"2026-12-19T06:27:29Z","action":"exclude","repo":"nebula9708/lstfn","id":1502913358,"reason":"empty","actor":"automation"}
+{"at":"2026-12-19T06:27:29Z","action":"exclude","repo":"willow5248/eblim","id":1502913369,"reason":"empty","actor":"automation"}
+{"at":"2026-12-19T06:27:30Z","action":"exclude","repo":"orbit498/jkpdb","id":1502913357,"reason":"empty","actor":"automation"}
+{"at":"2026-12-19T06:27:30Z","action":"exclude","repo":"rapid-echo55/qkgnz","id":1502913366,"reason":"empty","actor":"automation"}
+{"at":"2026-12-19T06:27:30Z","action":"exclude","repo":"nicud99azct9/lhgep","id":1502913362,"reason":"empty","actor":"automation"}
+{"at":"2026-12-19T06:27:31Z","action":"exclude","repo":"eager-zephyr33/jnta","id":1502913363,"reason":"empty","actor":"automation"}
+{"at":"2026-12-19T06:27:31Z","action":"radar-scan","scanned":22,"queued":0,"excluded":12,"skipped":10,"watermark":"2026-12-19"}
