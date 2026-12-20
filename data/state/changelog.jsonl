@@ -66,3 +66,4 @@
 {"at":"2026-12-20T11:49:48Z","action":"exclude","repo":"tuteng0915/Awesome-Codex-ImageGen-Skills","id":1342006575,"reason":"aggregator: README indexes many unrelated repositories","actor":"automation"}
 {"at":"2026-12-20T11:49:49Z","action":"exclude","repo":"johe123qwe/github-trending","id":628172384,"reason":"aggregator: README indexes many unrelated repositories","actor":"automation"}
 {"at":"2026-12-20T11:49:50Z","action":"catalog-scan","scanned":133,"queued":0,"excluded":2,"updated":0,"water":"2026-12-20"}
+{"at":"2026-12-20T13:31:04Z","action":"radar-scan","scanned":15,"queued":0,"excluded":0,"skipped":14,"watermark":"2026-12-20"}
