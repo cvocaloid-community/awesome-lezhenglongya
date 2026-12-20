@@ -86,6 +86,12 @@
       "at": "2026-12-17"
     },
     {
+      "id": 628172384,
+      "full_name": "johe123qwe/github-trending",
+      "reason": "aggregator: README indexes many unrelated repositories",
+      "at": "2026-12-20"
+    },
+    {
       "id": 1215126598,
       "full_name": "JuneYaooo/awesome-ai-media-cn",
       "reason": "aggregator: README indexes many unrelated repositories",
@@ -180,6 +186,12 @@
       "full_name": "soycodetrail/vibe-coding-gallery",
       "reason": "aggregator: README indexes many unrelated repositories",
       "at": "2026-12-18"
+    },
+    {
+      "id": 1342006575,
+      "full_name": "tuteng0915/Awesome-Codex-ImageGen-Skills",
+      "reason": "aggregator: README indexes many unrelated repositories",
+      "at": "2026-12-20"
     },
     {
       "id": 1502913359,
