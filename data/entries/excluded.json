@@ -194,6 +194,18 @@
       "at": "2026-12-20"
     },
     {
+      "id": 1426185360,
+      "full_name": "UnderleveledBuilder/awesome-social-media-skills",
+      "reason": "aggregator: README indexes many unrelated repositories",
+      "at": "2026-12-21"
+    },
+    {
+      "id": 1421198035,
+      "full_name": "UnderleveledBuilder/awesome-story-skills",
+      "reason": "aggregator: README indexes many unrelated repositories",
+      "at": "2026-12-21"
+    },
+    {
       "id": 1502913359,
       "full_name": "vectorcrisp9/llmi",
       "reason": "empty",
