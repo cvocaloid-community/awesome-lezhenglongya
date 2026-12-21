@@ -164,6 +164,12 @@
       "at": "2026-12-19"
     },
     {
+      "id": 1353060886,
+      "full_name": "noir-hedgehog/awesome-passport",
+      "reason": "aggregator: README indexes many unrelated repositories",
+      "at": "2026-12-21"
+    },
+    {
       "id": 1069915622,
       "full_name": "oj8k/update-Star",
       "reason": "aggregator: README indexes many unrelated repositories",
@@ -234,6 +240,12 @@
       "full_name": "XadillaX/xto",
       "reason": "archived",
       "at": "2026-12-17"
+    },
+    {
+      "id": 1358704800,
+      "full_name": "xianyu110/awesome-gpt-6-astra",
+      "reason": "aggregator: README indexes many unrelated repositories",
+      "at": "2026-12-21"
     },
     {
       "id": 1502889248,
