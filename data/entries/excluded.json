@@ -164,6 +164,12 @@
       "at": "2026-12-19"
     },
     {
+      "id": 597955944,
+      "full_name": "nixgnot/WOTR-CONTENTS-MODS-CN",
+      "reason": "aggregator: README indexes many unrelated repositories",
+      "at": "2026-12-22"
+    },
+    {
       "id": 1353060886,
       "full_name": "noir-hedgehog/awesome-passport",
       "reason": "aggregator: README indexes many unrelated repositories",
