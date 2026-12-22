@@ -128,6 +128,12 @@
       "at": "2026-12-17"
     },
     {
+      "id": 1503862971,
+      "full_name": "manuelpaulo/awesome-mitnc",
+      "reason": "aggregator: README indexes many unrelated repositories",
+      "at": "2026-12-22"
+    },
+    {
       "id": 933188396,
       "full_name": "maqibg/Stargazer",
       "reason": "aggregator: README indexes many unrelated repositories",
