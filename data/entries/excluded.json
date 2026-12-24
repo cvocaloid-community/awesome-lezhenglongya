@@ -302,10 +302,22 @@
       "at": "2026-12-19"
     },
     {
+      "id": 195626687,
+      "full_name": "yaoqs/resource-navigator",
+      "reason": "aggregator: README indexes many unrelated repositories",
+      "at": "2026-12-24"
+    },
+    {
       "id": 1455489419,
       "full_name": "ygx2378/awesome-fable-5-2-games",
       "reason": "aggregator: README indexes many unrelated repositories",
       "at": "2026-12-17"
+    },
+    {
+      "id": 1510677529,
+      "full_name": "yyx0620-hue/ducati-myspin-community",
+      "reason": "empty repository",
+      "at": "2026-12-24"
     },
     {
       "id": 1504575113,
