@@ -38,6 +38,12 @@
       "at": "2026-12-17"
     },
     {
+      "id": 709856847,
+      "full_name": "cxyfreedom/website-hot-hub",
+      "reason": "aggregator: README indexes many unrelated repositories",
+      "at": "2026-12-24"
+    },
+    {
       "id": 1502889249,
       "full_name": "darkmap4/nmco",
       "reason": "empty",
@@ -216,6 +222,12 @@
       "full_name": "orbit498/jkpdb",
       "reason": "empty",
       "at": "2026-12-19"
+    },
+    {
+      "id": 1510098133,
+      "full_name": "qqraise/haotian-ios26",
+      "reason": "empty repository",
+      "at": "2026-12-24"
     },
     {
       "id": 1502913366,
