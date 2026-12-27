@@ -138,3 +138,4 @@
 {"at":"2026-12-27T12:52:01Z","action":"exclude","repo":"krishna3163/best_shizuku_apps_for_android_no_root","id":1091550648,"reason":"aggregator: README indexes many unrelated repositories","actor":"automation"}
 {"at":"2026-12-27T12:52:02Z","action":"exclude","repo":"Melo-ops-7/UniXNU-baldur-macos27","id":1513739327,"reason":"empty repository","actor":"automation"}
 {"at":"2026-12-27T12:52:02Z","action":"catalog-scan","scanned":159,"queued":0,"excluded":2,"updated":0,"water":"2026-12-27"}
+{"at":"2026-12-27T15:26:54Z","action":"radar-scan","scanned":34,"queued":0,"excluded":0,"skipped":34,"watermark":"2026-12-27"}
