@@ -145,3 +145,7 @@
 {"at":"2026-12-28T05:26:19Z","action":"catalog-scan","scanned":200,"queued":0,"excluded":0,"updated":0,"water":"2026-12-28"}
 {"at":"2026-12-28T09:56:49Z","action":"exclude","repo":"fxydkj-beep/calculus","id":1331509450,"reason":"empty","actor":"automation"}
 {"at":"2026-12-28T09:56:50Z","action":"radar-scan","scanned":47,"queued":0,"excluded":1,"skipped":45,"watermark":"2026-12-28"}
+{"at":"2026-12-28T15:54:22Z","action":"exclude","repo":"haiyong-dev/moyu","id":409048369,"reason":"aggregator: README indexes many unrelated repositories","actor":"automation"}
+{"at":"2026-12-28T15:54:33Z","action":"exclude","repo":"mbdtf202-cyber/awesome-kindle","id":1455246910,"reason":"aggregator: README indexes many unrelated repositories","actor":"automation"}
+{"at":"2026-12-28T15:54:35Z","action":"exclude","repo":"nevertoday/xxd-panel-all","id":1344828611,"reason":"aggregator: README indexes many unrelated repositories","actor":"automation"}
+{"at":"2026-12-28T15:54:41Z","action":"catalog-scan","scanned":190,"queued":0,"excluded":3,"updated":0,"water":"2026-12-28"}

@@ -74,6 +74,12 @@
       "at": "2026-12-23"
     },
     {
+      "id": 409048369,
+      "full_name": "haiyong-dev/moyu",
+      "reason": "aggregator: README indexes many unrelated repositories",
+      "at": "2026-12-28"
+    },
+    {
       "id": 1502889250,
       "full_name": "healtright/wajtu",
       "reason": "empty",
@@ -188,6 +194,12 @@
       "at": "2026-12-18"
     },
     {
+      "id": 1455246910,
+      "full_name": "mbdtf202-cyber/awesome-kindle",
+      "reason": "aggregator: README indexes many unrelated repositories",
+      "at": "2026-12-28"
+    },
+    {
       "id": 1513739327,
       "full_name": "Melo-ops-7/UniXNU-baldur-macos27",
       "reason": "empty repository",
@@ -216,6 +228,12 @@
       "full_name": "nebula9708/lstfn",
       "reason": "empty",
       "at": "2026-12-19"
+    },
+    {
+      "id": 1344828611,
+      "full_name": "nevertoday/xxd-panel-all",
+      "reason": "aggregator: README indexes many unrelated repositories",
+      "at": "2026-12-28"
     },
     {
       "id": 1502913362,
