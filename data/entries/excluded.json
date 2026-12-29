@@ -32,6 +32,12 @@
       "at": "2026-12-19"
     },
     {
+      "id": 1125448741,
+      "full_name": "byst4nder/starList",
+      "reason": "aggregator: README indexes many unrelated repositories",
+      "at": "2026-12-29"
+    },
+    {
       "id": 1499973160,
       "full_name": "cvocaloid-community/awesome-cvocaloid",
       "reason": "aggregator: README indexes many unrelated repositories",
@@ -48,6 +54,12 @@
       "full_name": "darkmap4/nmco",
       "reason": "empty",
       "at": "2026-12-19"
+    },
+    {
+      "id": 695376593,
+      "full_name": "desonglll/my-awesome-stars",
+      "reason": "aggregator: README indexes many unrelated repositories",
+      "at": "2026-12-29"
     },
     {
       "id": 489605306,
@@ -252,6 +264,12 @@
       "full_name": "noir-hedgehog/awesome-passport",
       "reason": "aggregator: README indexes many unrelated repositories",
       "at": "2026-12-21"
+    },
+    {
+      "id": 1415266853,
+      "full_name": "oeaf/awesome-skills",
+      "reason": "aggregator: README indexes many unrelated repositories",
+      "at": "2026-12-29"
     },
     {
       "id": 1069915622,
