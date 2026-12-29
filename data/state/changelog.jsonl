@@ -159,3 +159,4 @@
 {"at":"2026-12-29T02:22:08Z","action":"exclude","repo":"OpenGithubs/Awesome-OpenRepos","id":1471108924,"reason":"aggregator: README indexes many unrelated repositories","actor":"automation"}
 {"at":"2026-12-29T02:22:11Z","action":"catalog-scan","scanned":69,"queued":0,"excluded":2,"updated":0,"water":"2026-12-29"}
 {"at":"2026-12-29T03:46:37Z","action":"radar-scan","scanned":30,"queued":0,"excluded":0,"skipped":28,"watermark":"2026-12-29"}
+{"at":"2026-12-29T12:46:14Z","action":"radar-scan","scanned":23,"queued":0,"excluded":0,"skipped":22,"watermark":"2026-12-29"}
