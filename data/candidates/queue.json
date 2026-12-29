@@ -1,4 +1,32 @@
 {
   "version": 1,
-  "entries": []
+  "entries": [
+    {
+      "id": 1515967234,
+      "full_name": "xujiaderider/mini-games",
+      "desc": "♪ 天依的游戏匣 — xujiaderider 的 34 款单文件网页小游戏合集（66CCFF 洛天依应援风格）：一个游戏一个文件夹，附简介与封面，打开即玩、断网也能玩。",
+      "stars": 0,
+      "language": "HTML",
+      "pushed_at": "2026-12-29T09:10:22Z",
+      "archived": false,
+      "fork": false,
+      "score": 30,
+      "signals": [
+        "core",
+        "description:strong"
+      ],
+      "category_suggestion": "data-tools",
+      "sources": [
+        "catalog"
+      ],
+      "evidence": [
+        "github-search",
+        "core",
+        "description:strong"
+      ],
+      "first_seen": "2026-12-29",
+      "last_seen": "2026-12-29",
+      "issue": null
+    }
+  ]
 }
